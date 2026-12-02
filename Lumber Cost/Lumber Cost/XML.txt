@@ -1,0 +1,32 @@
+<MatCost Version="1">
+	<CostCategory Name="Master">
+		<EffectiveDate Date="2023-02-15">
+			<MaterialCategory Name="DimensionLumber">
+				<Material PartCode="1414" StockLength="10000" Usage="Regular" CostPer="Nominal_Volume" Price="$703" Cost="$628" />
+				<Material PartCode="1414" StockLength="20000" Usage="Regular" CostPer="Nominal_Volume" Price="$703" Cost="$628" />
+				<Material PartCode="1414" StockLength="30000" Usage="Regular" CostPer="Nominal_Volume" Price="$664" Cost="$589" />
+				<Material PartCode="1414" StockLength="40000" Usage="Regular" CostPer="Nominal_Volume" Price="$664" Cost="$589" />
+				<Material PartCode="1414" StockLength="50000" Usage="Regular" CostPer="Nominal_Volume" Price="$5909" Cost="$5004" />
+				<Material PartCode="1414" StockLength="60000" Usage="Regular" CostPer="Nominal_Volume" Price="$664" Cost="$589" />
+				<Material PartCode="1414" StockLength="70000" Usage="Regular" CostPer="Nominal_Volume" Price="$700" Cost="$6025" />
+				<Material PartCode="1414" StockLength="80000" Usage="Regular" CostPer="Nominal_Volume" Price="$6001" Cost="$526" />
+				<Material PartCode="1414" StockLength="100000" Usage="Regular" CostPer="Nominal_Volume" Price="$5909" Cost="$5004" />
+				<Material PartCode="1414" StockLength="120000" Usage="Regular" CostPer="Nominal_Volume" Price="$664" Cost="$589" />
+				<Material PartCode="1414" StockLength="140000" Usage="Regular" CostPer="Nominal_Volume" Price="$700" Cost="$6025" />
+				<Material PartCode="1414" StockLength="160000" Usage="Regular" CostPer="Nominal_Volume" Price="$703" Cost="$628" />
+				<Material PartCode="1222" StockLength="10000" Usage="Regular" CostPer="Nominal_Volume" Price="$803" Cost="$728" />
+				<Material PartCode="1222" StockLength="20000" Usage="Regular" CostPer="Nominal_Volume" Price="$803" Cost="$728" />
+				<Material PartCode="1222" StockLength="30000" Usage="Regular" CostPer="Nominal_Volume" Price="$803" Cost="$728" />
+				<Material PartCode="1222" StockLength="40000" Usage="Regular" CostPer="Nominal_Volume" Price="$803" Cost="$728" />
+				<Material PartCode="1222" StockLength="50000" Usage="Regular" CostPer="Nominal_Volume" Price="$803" Cost="$728" />
+				<Material PartCode="1222" StockLength="60000" Usage="Regular" CostPer="Nominal_Volume" Price="$803" Cost="$728" />
+				<Material PartCode="1222" StockLength="70000" Usage="Regular" CostPer="Nominal_Volume" Price="$803" Cost="$728" />
+				<Material PartCode="1222" StockLength="80000" Usage="Regular" CostPer="Nominal_Volume" Price="$803" Cost="$728" />
+				<Material PartCode="1222" StockLength="100000" Usage="Regular" CostPer="Nominal_Volume" Price="$803" Cost="$728" />
+				<Material PartCode="1222" StockLength="120000" Usage="Regular" CostPer="Nominal_Volume" Price="$803" Cost="$728" />
+				<Material PartCode="1222" StockLength="140000" Usage="Regular" CostPer="Nominal_Volume" Price="$803" Cost="$728" />
+				<Material PartCode="1222" StockLength="160000" Usage="Regular" CostPer="Nominal_Volume" Price="$803" Cost="$728" />
+			</MaterialCategory>
+		</EffectiveDate>
+	</CostCategory>
+</MatCost>

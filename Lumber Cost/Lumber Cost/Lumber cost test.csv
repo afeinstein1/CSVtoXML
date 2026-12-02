@@ -1,0 +1,17 @@
+Loc,"Prod
+Code",Description,Len,"Curr
+Avg
+Cost",Adder,Total,"On
+Hand
+(Pcs)","AvgWk
+Usage
+(Pcs)","On Ord
+(Pcs)","On Ord
+Total",,,Manually added columns are in yellow,
+349A,1414,2 X 4 #2 SPF ,08,$526,$75,$6,001,"3,234",,
+349A,1414,2 X 4 #2 SPF ,10,$5,004,$75,$5,909,"4,116",,,,
+349A,1414,2 X 4 #2 SPF ,12,$589,$75,$664,"4,410",,,,,,,,,
+349A,1414,2 X 4 #2 SPF ,14,$6,025,$75,$700,"1,176",
+349A,1414,2 X 4 #2 SPF ,16,$628,$75,$703,"2,646",,,,
+349A,1222,2 X 4 #2 SP ,16,$728,$75,$803,"2,646",,,,
+

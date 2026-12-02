@@ -1,0 +1,3 @@
+C:\Users\aaron\source\repos\Lumber Cost\Lumber Cost\x64\Release\Lumber Cost.vcxproj.AssemblyReference.cache
+C:\Users\aaron\source\repos\Lumber Cost\Lumber Cost\x64\Release\LumberCost.MyForm.resources
+C:\Users\aaron\source\repos\Lumber Cost\Lumber Cost\x64\Release\Lumber Cost.vcxproj.GenerateResource.cache

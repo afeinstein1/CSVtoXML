@@ -1,0 +1,23 @@
+﻿  ExcelReader.cpp
+  Lumber.cpp
+C:\Users\aaron\source\repos\Lumber Cost\Lumber Cost\Lumber.cpp(70,34): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\aaron\source\repos\Lumber Cost\Lumber Cost\Lumber.cpp(83,38): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\aaron\source\repos\Lumber Cost\Lumber Cost\Lumber.cpp(104,34): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\aaron\source\repos\Lumber Cost\Lumber Cost\Lumber.cpp(136,34): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\aaron\source\repos\Lumber Cost\Lumber Cost\Lumber.cpp(168,34): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\aaron\source\repos\Lumber Cost\Lumber Cost\Lumber.cpp(200,34): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\aaron\source\repos\Lumber Cost\Lumber Cost\Lumber.cpp(232,34): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\aaron\source\repos\Lumber Cost\Lumber Cost\Lumber.cpp(264,34): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\aaron\source\repos\Lumber Cost\Lumber Cost\Lumber.cpp(296,34): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\aaron\source\repos\Lumber Cost\Lumber Cost\Lumber.cpp(328,34): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\aaron\source\repos\Lumber Cost\Lumber Cost\Lumber.cpp(348,34): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\aaron\source\repos\Lumber Cost\Lumber Cost\Lumber.cpp(368,34): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\aaron\source\repos\Lumber Cost\Lumber Cost\Lumber.cpp(388,34): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\aaron\source\repos\Lumber Cost\Lumber Cost\Lumber.cpp(408,34): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\aaron\source\repos\Lumber Cost\Lumber Cost\Lumber.cpp(428,34): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  MyForm.cpp
+C:\Users\aaron\source\repos\Lumber Cost\Lumber Cost\MyForm.cpp(7,6): warning C4829: Possibly incorrect parameters to function main. Consider 'int main(Platform::Array<Platform::String^>^ argv)'
+  .NETFramework,Version=v4.7.2.AssemblyAttributes.cpp
+  Generating Code...
+  ExcelReader.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+  Lumber Cost.vcxproj -> C:\Users\aaron\source\repos\Lumber Cost\x64\Release\Lumber Cost.exe

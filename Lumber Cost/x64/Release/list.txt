@@ -1,0 +1,6 @@
+To add a value enter a comma and then the value you want to enter,
+Version:,1,2,3,
+Category:,Master,Master 1,221 Actual,349 Actual,
+Material:,Dimension Lumber,Dimension Lumber 2,
+Usage:,Regular,
+CostPer:,Nominal_Volume,
